@@ -1,0 +1,49 @@
+name: Feature request
+description: Stel een gerichte verbetering voor Trading Monitor voor
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Beschrijf het probleem en de gewenste uitkomst. Deel geen private broker- of financiële gegevens.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Probleem of behoefte
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Voorgestelde oplossing
+      description: Beschrijf gewenst gedrag, invoer en uitvoer.
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Onderdeel
+      options:
+        - Frontend/dashboard
+        - Node.js API of scripts
+        - Python breakoutbackend
+        - IBKR-synchronisatie
+        - Scanner
+        - Installatie/deployment
+        - Documentatie
+        - Anders
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatieven en grenzen
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Veiligheid
+      options:
+        - label: Het voorstel vereist geen opslag van credentials of private financiële data in Git.
+          required: true
+        - label: Eventuele brokerintegratie blijft read-only en voert geen orders uit.
+          required: true
