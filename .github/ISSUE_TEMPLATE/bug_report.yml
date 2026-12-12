@@ -1,0 +1,64 @@
+name: Bug report
+description: Meld reproduceerbaar ongewenst gedrag in Trading Monitor
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Deel geen accountgegevens, credentials, Flex-bestanden, snapshots of andere financiële privégegevens. Meld beveiligingsproblemen privé volgens SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Versie of commit
+      placeholder: 0.43.3 of commit-SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Onderdeel
+      options:
+        - Frontend/dashboard
+        - Node.js API of scripts
+        - Python breakoutbackend
+        - IBKR-synchronisatie
+        - Scanner
+        - Installatie/deployment
+        - Documentatie
+        - Anders
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Probleem
+      description: Beschrijf wat er gebeurt en wat je verwachtte.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproductiestappen
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Omgeving
+      description: Besturingssysteem, Node/Python-versie, browser en relevante configuratie zonder geheimen.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Uitgevoerde controles
+      description: Vermeld testcommando's, foutmeldingen en gesaniteerde logs.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Controle
+      options:
+        - label: Ik heb geen credentials, accountgegevens of private financiële data toegevoegd.
+          required: true
+        - label: Dit is geen beveiligingsmelding; beveiligingsproblemen meld ik privé volgens SECURITY.md.
+          required: true
